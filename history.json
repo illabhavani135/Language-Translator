@@ -1,0 +1,194 @@
+[
+    {
+        "input": "I love you, Bhavani.",
+        "output": "నేను నిన్ను ప్రేమిస్తున్నాను, భవాని.",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "Hi, Bhavani.",
+        "output": "అవును భవానీ.",
+        "source": "Hindi",
+        "target": "Telugu"
+    },
+    {
+        "input": "woman safty",
+        "output": "మహిళల భద్రత",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "I love NLP.",
+        "output": "मुझे एनएलपी पसंद है।",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "Nenu rajahmundry lo chadhuvukuntunnanu.",
+        "output": "Ek studeer in Rajahmundry.",
+        "source": "Telugu",
+        "target": "Afrikaans"
+    },
+    {
+        "input": "Bhavani",
+        "output": "భవానీ",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "Nenu rajahmundry lo chadhuvukuntunnanu.",
+        "output": "I am studying in Rajahmundry.",
+        "source": "Telugu",
+        "target": "English"
+    },
+    {
+        "input": "pdated 3rd year → Final-year CSE student\r\nMade the profile suitable for software/fresher roles\r\nChanged the internship description to focus on Frontend Web Development\r\nKept your Hotel Booking Website as your main project\r\nIncluded your actual technical skills: Python, C, HTML, CSS, JavaScript, MySQL, AI/ML fundamentals\r\nRemoved exaggerated claims so you can confidently explain everything in an interview\r\nImproved the wording and structure for ATS screening\r\nKept your education, certifications, LinkedIn, email and phone details",
+        "output": "3వ సంవత్సరం pdated → చివరి సంవత్సరం CSE విద్యార్థి\r\nసాఫ్ట్‌వేర్/ఫ్రెషర్ పాత్రలకు తగినట్లుగా ప్రొఫైల్‌ను రూపొందించారు\r\nఫ్రంటెండ్ వెబ్ డెవలప్‌మెంట్‌పై దృష్టి పెట్టడానికి ఇంటర్న్‌షిప్ వివరణను మార్చారు\r\nమీ హోటల్ బుకింగ్ వెబ్‌సైట్‌ను మీ ప్రధాన ప్రాజెక్ట్‌గా ఉంచుకోండి\r\nమీ వాస్తవ సాంకేతిక నైపుణ్యాలు ఉన్నాయి: పైథాన్, C, HTML, CSS, JavaScript, MySQL, AI/ML ఫండమెంటల్స్\r\nఅతిశయోక్తి క్లెయిమ్‌లు తీసివేయబడ్డాయి కాబట్టి మీరు ఇంటర్వ్యూలో ప్రతి విషయాన్ని నమ్మకంగా వివరించవచ్చు\r\nATS స్క్రీనింగ్ కోసం పదాలు మరియు నిర్మాణం మెరుగుపరచబడింది\r\nమీ విద్య, ధృవపత్రాలు, లింక్డ్‌ఇన్, ఇమెయిల్ మరియు ఫోన్ వివరాలను ఉంచండి",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "i love to speak in english",
+        "output": "আমি ইংরেজিতে কথা বলতে ভালোবাসি",
+        "source": "English",
+        "target": "Bengali"
+    },
+    {
+        "input": "This is one language translator web application.",
+        "output": "ಇದು ಒಂದು ಭಾಷಾ ಅನುವಾದಕ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ಆಗಿದೆ.",
+        "source": "English",
+        "target": "Kannada"
+    },
+    {
+        "input": "मुझे एनएलपी पसंद है।",
+        "output": "నాకు NLP అంటే ఇష్టం.",
+        "source": "Hindi",
+        "target": "Telugu"
+    },
+    {
+        "input": "I want to learn NLP.",
+        "output": "मैं एनएलपी सीखना चाहता हूं।",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "I want to learn NLP.",
+        "output": "मैं एनएलपी सीखना चाहता हूं।",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "nenu nlp nerchukovali anukuntnnanu.",
+        "output": "I think I should learn black.",
+        "source": "Telugu",
+        "target": "English"
+    },
+    {
+        "input": "my name is bhavani",
+        "output": "నా పేరు భవానీ",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "my name is bhavani",
+        "output": "నా పేరు భవానీ",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "मुझे एनएलपी पसंद है।",
+        "output": "আমি NLP পছন্দ করি।",
+        "source": "Hindi",
+        "target": "Bengali"
+    },
+    {
+        "input": "ಇದು ಭವಾನಿ.",
+        "output": "ఈమె భవానీ.",
+        "source": "Kannada",
+        "target": "Telugu"
+    },
+    {
+        "input": "This is one language translator web application.",
+        "output": "这是一种语言翻译网络应用程序。",
+        "source": "English",
+        "target": "Chinese (Simplified)"
+    },
+    {
+        "input": "I love NLP.",
+        "output": "मुझे एनएलपी पसंद है।",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "This is one language translator web application.",
+        "output": "ఇది ఒక భాషా అనువాదకుని వెబ్ అప్లికేషన్.",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "I love NLP.",
+        "output": "나는 NLP를 좋아합니다.",
+        "source": "English",
+        "target": "Korean"
+    },
+    {
+        "input": "I love NLP.",
+        "output": "나는 NLP를 좋아합니다.",
+        "source": "English",
+        "target": "Korean"
+    },
+    {
+        "input": "This is Bhavani.",
+        "output": "ಇದು ಭವಾನಿ.",
+        "source": "English",
+        "target": "Kannada"
+    },
+    {
+        "input": "this is bhavani",
+        "output": "ये है भवानी",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "Natural Language Processing (NLP) is a field of artificial intelligence that focuses on enabling computers to understand, interpret, and process human language. It combines techniques from computer science, linguistics, and machine learning to analyze text and speech data. NLP allows machines to interact with humans in a natural way using languages such as English or Telugu. It is used to perform tasks like text classification, language translation, sentiment analysis, and text summarization. NLP systems first process the input text by breaking it into smaller units such as words and sentences. Then the system analyzes the meaning and structure of the language. Many machine learning and deep learning models are used to improve the accuracy of NLP systems. NLP plays an important role in modern applications such as chatbots, virtual assistants, and search engines. Popular tools like voice assistants and translation systems use NLP technology. Overall, NLP helps computers understand human language and provide meaningful responses.",
+        "output": "నేచురల్ లాంగ్వేజ్ ప్రాసెసింగ్ (NLP) అనేది కృత్రిమ మేధస్సు యొక్క రంగం, ఇది మానవ భాషను అర్థం చేసుకోవడానికి, అర్థం చేసుకోవడానికి మరియు ప్రాసెస్ చేయడానికి కంప్యూటర్‌లను ఎనేబుల్ చేయడంపై దృష్టి పెడుతుంది.ఇది టెక్స్ట్ మరియు స్పీచ్ డేటాను విశ్లేషించడానికి కంప్యూటర్ సైన్స్, లింగ్విస్టిక్స్ మరియు మెషిన్ లెర్నింగ్ నుండి టెక్నిక్‌లను మిళితం చేస్తుంది.NLP యంత్రాలు ఆంగ్లం లేదా తెలుగు వంటి భాషలను ఉపయోగించి సహజమైన రీతిలో మానవులతో సంభాషించడానికి అనుమతిస్తుంది.ఇది టెక్స్ట్ క్లాసిఫికేషన్, లాంగ్వేజ్ ట్రాన్స్‌లేషన్, సెంటిమెంట్ అనాలిసిస్ మరియు టెక్స్ట్ సారాంశం వంటి పనులను నిర్వహించడానికి ఉపయోగించబడుతుంది.NLP వ్యవస్థలు మొదట ఇన్‌పుట్ టెక్స్ట్‌ను పదాలు మరియు వాక్యాల వంటి చిన్న యూనిట్‌లుగా విభజించడం ద్వారా ప్రాసెస్ చేస్తాయి.అప్పుడు సిస్టమ్ భాష యొక్క అర్థం మరియు నిర్మాణాన్ని విశ్లేషిస్తుంది.NLP సిస్టమ్స్ యొక్క ఖచ్చితత్వాన్ని మెరుగుపరచడానికి అనేక యంత్ర అభ్యాసం మరియు లోతైన అభ్యాస నమూనాలు ఉపయోగించబడతాయి.చాట్‌బాట్‌లు, వర్చువల్ అసిస్టెంట్‌లు మరియు సెర్చ్ ఇంజన్‌ల వంటి ఆధునిక అప్లికేషన్‌లలో NLP ముఖ్యమైన పాత్ర పోషిస్తుంది.వాయిస్ అసిస్టెంట్‌లు మరియు అనువాద సిస్టమ్‌ల వంటి ప్రసిద్ధ సాధనాలు NLP సాంకేతికతను ఉపయోగిస్తాయి.మొత్తంమీద, మానవ భాషను అర్థం చేసుకోవడానికి మరియు అర్థవంతమైన ప్రతిస్పందనలను అందించడానికి కంప్యూటర్‌లకు NLP సహాయపడుతుంది.",
+        "source": "English",
+        "target": "Telugu"
+    },
+    {
+        "input": "My name is Bhavani.",
+        "output": "मेरा नाम भवानी है.",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "na friend peru varshitha",
+        "output": "ಸ್ನೇಹಿತೆಯ ಹೆಸರು ವರ್ಷಿತಾ",
+        "source": "Telugu",
+        "target": "Kannada"
+    },
+    {
+        "input": "na peru bhavani",
+        "output": "मेरा नाम भवानी है",
+        "source": "Telugu",
+        "target": "Hindi"
+    },
+    {
+        "input": "my name is bhavani",
+        "output": "my naam is bhavani",
+        "source": "English",
+        "target": "Afrikaans"
+    },
+    {
+        "input": "na friend peru varshitha",
+        "output": "सहेली का नाम वर्षिता है",
+        "source": "Telugu",
+        "target": "Hindi"
+    },
+    {
+        "input": "my name is bhavani",
+        "output": "నా పేరు భవానీ",
+        "source": "English",
+        "target": "Telugu"
+    }
+]
