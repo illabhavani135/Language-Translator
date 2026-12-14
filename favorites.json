@@ -1,0 +1,20 @@
+[
+    {
+        "input": "I love NLP.",
+        "output": "मुझे एनएलपी पसंद है।",
+        "source": "English",
+        "target": "Hindi"
+    },
+    {
+        "input": "मुझे एनएलपी पसंद है।",
+        "output": "నాకు NLP అంటే ఇష్టం.",
+        "source": "Hindi",
+        "target": "Telugu"
+    },
+    {
+        "input": "I want to learn NLP.",
+        "output": "मैं एनएलपी सीखना चाहता हूं।",
+        "source": "English",
+        "target": "Hindi"
+    }
+]
